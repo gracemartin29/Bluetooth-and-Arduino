@@ -5,3 +5,6 @@
  - BLUETOOTH_MOTOR includes controlling motor speed from a phone, using the LightBlue app.
  - BLUETOOTH_MOTOR_BUTTON includes turning a motor on and off/ full speed and completely stopped with a button, connected to a different arduino (arduino - arduino communication).
  - BLUETOOTH_MOTOR_POTENTIOMETER includes controlling motor speed with a potentiometer, connected to a different arduino (arduino - arduino communication).
+
+### Gallery
+See [gallery website](https://github.com/gracemartin29/Masterclass-Gallery.git) for photos and videos.
